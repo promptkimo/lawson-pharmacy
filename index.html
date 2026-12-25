@@ -20,11 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/img/logo.svg">
 <meta name="theme-color" content="#faf8f4">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400..600&display=swap">
+<link rel="preload" href="/font/a.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Pharmacy","@id":"https://pharmacy.lawson-shop.com/#pharmacy","name":"樂森藥局","alternateName":"LAWSON PHARMACY","url":"https://pharmacy.lawson-shop.com/","telephone":"+886-6-251-1338","image":["https://pharmacy.lawson-shop.com/img/front.jpg","https://pharmacy.lawson-shop.com/img/floor.jpg"],"logo":"https://pharmacy.lawson-shop.com/img/logo.svg","foundingDate":"2015","address":{"@type":"PostalAddress","postalCode":"704","addressRegion":"台南市","addressLocality":"北區","streetAddress":"和緯路二段336號","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":23.0125729,"longitude":120.2049438},"hasMap":"https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E6%A3%AE%E8%97%A5%E5%B1%80&query_place_id=ChIJmSGT_Fd2bjQRvXiHeGWqn3w","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"00:00","closes":"00:00"}],"sameAs":["https://www.facebook.com/lawsonpharm/","https://www.instagram.com/lawsonpharm/","https://www.threads.com/@lawsonpharm","https://page.line.me/tsx6095n"]},{"@type":"WebSite","@id":"https://pharmacy.lawson-shop.com/#website","name":"樂森藥局","alternateName":["LAWSON PHARMACY","pharmacy.lawson-shop.com"],"url":"https://pharmacy.lawson-shop.com/","inLanguage":"zh-Hant-TW","publisher":{"@id":"https://pharmacy.lawson-shop.com/#pharmacy"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Pharmacy","@id":"https://pharmacy.lawson-shop.com/#pharmacy","name":"樂森藥局","alternateName":"LAWSON PHARMACY","url":"https://pharmacy.lawson-shop.com/","telephone":"+886-6-251-1338","image":["https://pharmacy.lawson-shop.com/img/front.jpg","https://pharmacy.lawson-shop.com/img/floor.jpg"],"logo":"https://pharmacy.lawson-shop.com/img/logo.svg","foundingDate":"2015","address":{"@type":"PostalAddress","postalCode":"704","addressRegion":"台南市","addressLocality":"北區","streetAddress":"和緯路二段336號","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":23.0125729,"longitude":120.2049438},"hasMap":"https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E6%A3%AE%E8%97%A5%E5%B1%80&query_place_id=ChIJmSGT_Fd2bjQRvXiHeGWqn3w","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"00:00","closes":"00:00"}],"sameAs":["https://www.facebook.com/lawsonpharm/","https://www.instagram.com/lawsonpharm/","https://www.threads.com/@lawsonpharm","https://page.line.me/tsx6095n"]},{"front":[480,850],"books":[502],"sign":[480,800,1150],"floor":[480,800,1499],"hero":[480,884],"cups":[512],"houses":[480,675],"line":[480,800,1050],"gifts":[480,540],"cooper":[440],"read":[480,740]}]}</script>
 </head>
 <body data-h="a">
 <div class="top"><ul class="in" aria-label="樂森的其他網站和社群">
@@ -54,13 +52,13 @@
       <p>樂森藥局，台南北區和緯路上的社區藥局。<br>週一至週六 <span class="nb">9:00–22:00</span></p>
       <a class="btn" href="/about">認識樂森</a>
     </div>
-    <img src="/img/hero.jpg" width="884" height="724" alt="插圖：穿白袍的邊境牧羊犬 Cooper 站在木櫃台後面，遞出一個白色藥袋">
+    <img fetchpriority="high" src="/img/hero-884.webp" srcset="/img/hero-480.webp 480w, /img/hero-884.webp 884w" sizes="(max-width:820px) 100vw, 640px" width="884" height="724" alt="插圖：穿白袍的邊境牧羊犬 Cooper 站在木櫃台後面，遞出一個白色藥袋">
   </div></div>
   <div class="in go">
-    <a href="/rx"><img src="/img/line.jpg" width="1050" height="820" alt="插圖：Cooper 拿手機拍下桌上的處方箋"><h2>領藥服務</h2><p>慢箋怎麼領、要帶什麼、愛滋指定藥局</p></a>
-    <a href="/select"><img src="/img/houses.jpg" width="675" height="900" alt="二樓的小屋造型層架，擺著寶寶用品"><h2>二樓選物</h2><p>寶寶用品、童書玩具、水壺、香氛</p></a>
-    <a href="/about"><img src="/img/read.jpg" width="740" height="740" alt="插圖：Cooper 坐在地毯上看繪本"><h2>認識樂森</h2><p>藥局的故事、藥師和見習生 Cooper</p></a>
-    <a href="/visit"><img src="/img/front.jpg" width="850" height="540" alt="樂森藥局門口的招牌"><h2>交通與聯絡</h2><p>地圖、停車、時間和所有連結</p></a>
+    <a href="/rx"><img src="/img/line-1050.webp" srcset="/img/line-480.webp 480w, /img/line-800.webp 800w, /img/line-1050.webp 1050w" sizes="(max-width:820px) 50vw, 240px" width="1050" height="820" loading="lazy" alt="插圖：Cooper 拿手機拍下桌上的處方箋"><h2>領藥服務</h2><p>慢箋怎麼領、要帶什麼、愛滋指定藥局</p></a>
+    <a href="/select"><img src="/img/houses-675.webp" srcset="/img/houses-480.webp 480w, /img/houses-675.webp 675w" sizes="(max-width:820px) 50vw, 240px" width="675" height="900" loading="lazy" alt="二樓的小屋造型層架，擺著寶寶用品"><h2>二樓選物</h2><p>寶寶用品、童書玩具、水壺、香氛</p></a>
+    <a href="/about"><img src="/img/read-740.webp" srcset="/img/read-480.webp 480w, /img/read-740.webp 740w" sizes="(max-width:820px) 50vw, 240px" width="740" height="740" loading="lazy" alt="插圖：Cooper 坐在地毯上看繪本"><h2>認識樂森</h2><p>藥局的故事、藥師和見習生 Cooper</p></a>
+    <a href="/visit"><img src="/img/front-850.webp" srcset="/img/front-480.webp 480w, /img/front-850.webp 850w" sizes="(max-width:820px) 50vw, 240px" width="850" height="540" loading="lazy" alt="樂森藥局門口的招牌"><h2>交通與聯絡</h2><p>地圖、停車、時間和所有連結</p></a>
   </div>
   <section class="in"><dl class="facts">
     <div><dt>地址</dt><dd>台南市北區<span class="nb">和緯路二段336號</span></dd></div>
