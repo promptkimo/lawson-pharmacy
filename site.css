@@ -1,0 +1,167 @@
+/* 顏色只有四個：米白底、深綠字、灰綠小字、一個綠色。底色跟插圖的紙色一樣，插圖才會融進頁面 */
+:root{color-scheme:light;--bg:#faf8f4;--ink:#2a3d33;--soft:#5f6b63;--green:#3d7a5c;--line:#e4ddd0;--pad:clamp(24px,5vw,48px)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:116px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.9 "Chiron GoRound TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip;line-break:strict}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+i{font-style:normal}
+h1,h2,h3{font-weight:500;line-height:1.45}
+h1{font-size:clamp(34px,4.2vw,50px)}
+h1:focus{outline:none}
+h2{font-size:clamp(25px,2.7vw,33px)}
+h3{font-size:20px}
+h1 span,h2 span,.nb{display:inline-block}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+.in{width:min(1120px,100%);margin-inline:auto;padding-inline:var(--pad)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,7vw,96px);align-items:center}
+.btn{display:inline-block;padding:12px 32px;border-radius:28px;background:var(--green);color:#fff;font-weight:500;text-decoration:none;line-height:1.75}
+.btn:hover{background:var(--ink)}
+:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+
+/* 最上面一排：其他網站和社群 */
+.top{border-bottom:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--soft)}
+.top ul{display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:28px}
+.top a{display:block;padding:9px 0;text-decoration:none;white-space:nowrap}
+.top a[href]:hover{color:var(--ink);text-decoration:underline}
+
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:20px;height:96px}
+.logo{position:relative;display:flex;align-items:center;align-self:stretch;text-decoration:none;white-space:nowrap;margin-right:auto}
+.logo b{font-size:36px;font-weight:600;line-height:1.2;letter-spacing:.04em}
+.logo svg{flex:none;width:77px;height:54px;margin-right:16px}
+.peek{flex:none;align-self:flex-end;width:69px;height:85px;margin:0 14px -8px 0}
+/* Cooper 趴在頁尾的線上 */
+.sit{position:relative;z-index:1;display:flex;justify-content:flex-end;margin-top:24px;margin-bottom:-8px}
+.sit img{width:76px}
+[data-h=a] .peek,[data-h=a] .flogo,[data-h=b] .logo svg,[data-h=b] .sit{display:none}
+[data-h=b] footer{margin-top:clamp(24px,4vw,48px)}
+.flogo svg{display:block;width:92px;height:64px;margin-bottom:14px}
+nav{display:flex;flex:none;font-size:16px}
+nav a+a{margin-left:clamp(18px,2.6vw,34px)}
+nav a{flex:none;padding:8px 0;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current]{color:var(--green);font-weight:500;border-color:var(--green)}
+header .btn{padding:6px 20px;font-size:16px;margin-left:12px}
+
+section{padding-block:clamp(44px,6vw,80px)}
+.hero{padding-block:clamp(8px,1.5vw,16px) clamp(32px,4vw,56px)}
+.hero .two{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px)}
+.hero p{margin-top:20px}
+.hero .btn{margin-top:32px}
+
+.go{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,2.6vw,32px)}
+.go a{display:block;text-decoration:none}
+.go img{aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.go h2{font-size:21px;margin-top:16px}
+.go a:hover h2{color:var(--green);text-decoration:underline}
+.go p{margin-top:4px;color:var(--soft);font-size:16px;line-height:1.75}
+
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(24px,4vw,56px);border-top:1px solid var(--line);padding-top:32px}
+dt{color:var(--soft)}
+
+.more{display:inline-block;margin:32px 0 0 24px;padding:12px 0;color:var(--green)}
+.big{font-size:clamp(22px,2.4vw,28px);line-height:1.6;color:var(--ink)}
+
+/* 漫畫：目錄一排四格，內頁一欄往下看 */
+.eps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,2.6vw,32px);margin-top:28px}
+.eps a{display:block;text-decoration:none}
+.eps img{border-radius:6px}
+.eps span{display:block;margin-top:12px;color:var(--soft);font-size:15px;line-height:1.6}
+.eps a:hover h3{color:var(--green);text-decoration:underline}
+.ep .in{max-width:calc(720px + 2*var(--pad))}
+.back{display:inline-block;padding:8px 0;margin-bottom:8px;color:var(--green)}
+.strip>*+*{margin-top:16px}
+.quad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.say{border-block:1px solid var(--line);padding-block:14px}
+.say li{padding-top:14px}
+.say p{padding:0;color:var(--soft)}
+.say b{font-weight:500;color:var(--ink)}
+.memo{margin-top:clamp(36px,5vw,56px)}
+.memo .rows{margin-top:24px}
+.tag{color:var(--green)}
+.tag+h2{margin-top:4px}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;padding-block:28px}
+.pn a:not(.btn){padding:8px 0;color:var(--green)}
+
+/* 內頁 */
+.head{padding-block:clamp(28px,4vw,52px) clamp(20px,3vw,32px)}
+.head p{margin-top:12px;max-width:42em}
+.jump{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:20px}
+.jump a{display:block;padding:8px 0;color:var(--green)}
+.rule{border-top:1px solid var(--line)}
+.txt p+p{margin-top:14px}
+h2+p,h2+.rows{margin-top:18px}
+.txt .btn{margin-top:28px}
+.txt .more{margin-top:28px}
+.rows>*{padding-block:14px;border-top:1px solid var(--line)}
+.rows>:last-child{border-bottom:1px solid var(--line)}
+.rows p{color:var(--soft)}
+dl.rows>div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:14px}
+.steps{counter-reset:s}
+.steps li{display:grid;grid-template-columns:36px minmax(0,1fr);counter-increment:s}
+.steps li::before{content:counter(s);color:var(--green);font-size:20px;font-weight:500;line-height:1.7}
+.side{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px clamp(36px,7vw,96px)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--green);font-size:24px;line-height:1.35}
+[open]>summary::after{content:"−"}
+details p{padding:6px 44px 6px 0}
+.note{margin-top:16px;font-size:15px;color:var(--soft)}
+
+.wide img{aspect-ratio:1499/810;max-height:560px;object-fit:cover;object-position:50% 60%;border-radius:6px}
+.kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,2.6vw,32px);margin-top:32px}
+.kinds img{aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.kinds h3{margin-top:14px}
+.kinds p{color:var(--soft);font-size:16px;line-height:1.75}
+.pic{border-radius:6px}
+
+footer{border-top:1px solid var(--line);padding-block:36px 44px;font-size:16px}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 56px}
+footer p{color:var(--soft)}
+footer ul{display:flex;flex-wrap:wrap;gap:0 28px}
+footer li a{display:inline-block;padding-block:6px;white-space:nowrap}
+@media(min-width:821px){footer ul{flex-wrap:nowrap;column-gap:0}footer li+li{margin-left:28px}}
+
+@media(max-width:1080px){
+ html{scroll-padding-top:72px}
+ .top ul{justify-content:space-between;column-gap:12px}
+ .top{font-size:13px}
+ .top i{display:none}
+ /* 手機往下滑時，商標那排收起來，選單留在最上面 */
+ header{top:-64px}
+ header .in{flex-wrap:wrap;gap:0;height:auto;padding-inline:16px}
+ .top .in{padding-inline:16px}
+ .logo,header>.in>.btn{order:0}
+ .logo{height:64px}
+ .logo b{font-size:28px}
+ .logo svg{width:57px;height:40px;margin-right:11px}
+ .peek{width:49px;height:60px;margin:0 10px 0 0;align-self:center}
+ .sit{margin-bottom:-6px}
+ .sit img{width:62px}
+ nav{order:1;flex:0 0 100%;justify-content:space-between;font-size:15px}
+ nav a+a{margin-left:0}
+ nav a{padding:9px 0}
+ nav i{display:none}
+ header .btn{padding:5px 18px;font-size:15px}
+}
+@media(max-width:820px){
+ body{font-size:16px}
+ .hero{padding-block:28px 32px}
+ .two,.hero .two,.side,.facts,footer .in{grid-template-columns:minmax(0,1fr)}
+ .hero .two{gap:20px}
+ .two{gap:32px}
+ .quad{grid-template-columns:minmax(0,1fr)}
+ .go,.kinds,.eps{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
+ .go h2{font-size:19px;margin-top:12px}
+ .go p,.kinds p{font-size:15px}
+ .eps h3{font-size:18px}
+ .more{margin-left:16px}
+ .pn .btn{padding-inline:24px}
+ .facts{gap:14px}
+ .wide img{aspect-ratio:4/3}
+ .last{order:1}
+}
+@media(max-width:374px){nav{font-size:14px}.logo b{font-size:25px}.logo svg{width:50px;height:35px;margin-right:9px}.top{font-size:12px}}

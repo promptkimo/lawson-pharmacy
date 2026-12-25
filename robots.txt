@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://pharmacy.lawson-shop.com/sitemap.xml
