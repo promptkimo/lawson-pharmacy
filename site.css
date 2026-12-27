@@ -37,7 +37,7 @@ header .in{display:flex;align-items:center;gap:20px;height:96px}
 .logo svg{flex:none;width:77px;height:54px;margin-right:16px}
 .peek{flex:none;align-self:flex-end;width:69px;height:85px;margin:0 14px -8px 0}
 /* Cooper 趴在頁尾的線上 */
-.sit{position:relative;z-index:1;display:flex;justify-content:flex-end;margin-top:24px;margin-bottom:-8px}
+.sit{position:relative;z-index:1;display:flex;justify-content:flex-end;margin-top:24px;margin-bottom:-14px}
 .sit img{width:76px}
 [data-h=a] .peek,[data-h=a] .flogo,[data-h=b] .logo svg,[data-h=b] .sit{display:none}
 [data-h=b] footer{margin-top:clamp(24px,4vw,48px)}
