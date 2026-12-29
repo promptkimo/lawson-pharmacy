@@ -18,11 +18,14 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/img/logo.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#faf8f4">
 <link rel="preload" href="/font/a.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Pharmacy","@id":"https://pharmacy.lawson-shop.com/#pharmacy","name":"樂森藥局","alternateName":"LAWSON PHARMACY","url":"https://pharmacy.lawson-shop.com/","telephone":"+886-6-251-1338","image":["https://pharmacy.lawson-shop.com/img/front.jpg","https://pharmacy.lawson-shop.com/img/floor.jpg"],"logo":"https://pharmacy.lawson-shop.com/img/logo.svg","foundingDate":"2015","address":{"@type":"PostalAddress","postalCode":"704","addressRegion":"台南市","addressLocality":"北區","streetAddress":"和緯路二段336號","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":23.0125729,"longitude":120.2049438},"hasMap":"https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E6%A3%AE%E8%97%A5%E5%B1%80&query_place_id=ChIJmSGT_Fd2bjQRvXiHeGWqn3w","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"00:00","closes":"00:00"}],"sameAs":["https://www.facebook.com/lawsonpharm/","https://www.instagram.com/lawsonpharm/","https://www.threads.com/@lawsonpharm","https://page.line.me/tsx6095n"],"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2027-01-01","validThrough":"2027-01-01"},{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2027-01-10","validThrough":"2027-01-15"}]},{"front":[480,850],"books":[502],"sign":[480,800,1150],"floor":[480,800,1499],"plush":[340],"hero":[480,884],"cardselect":[480,740],"cups":[512],"houses":[480,675],"carddoor":[480,740],"line":[480,800,1050],"gifts":[480,540],"cooper":[440],"wall":[480,800,1499],"read":[480,740]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Pharmacy","@id":"https://pharmacy.lawson-shop.com/#pharmacy","name":"樂森藥局","alternateName":"LAWSON PHARMACY","url":"https://pharmacy.lawson-shop.com/","telephone":"+886-6-251-1338","image":["https://pharmacy.lawson-shop.com/img/front.jpg","https://pharmacy.lawson-shop.com/img/floor.jpg"],"logo":"https://pharmacy.lawson-shop.com/img/logo-512.png","foundingDate":"2015","address":{"@type":"PostalAddress","postalCode":"704","addressRegion":"台南市","addressLocality":"北區","streetAddress":"和緯路二段336號","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":23.0125729,"longitude":120.2049438},"hasMap":"https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E6%A3%AE%E8%97%A5%E5%B1%80&query_place_id=ChIJmSGT_Fd2bjQRvXiHeGWqn3w","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"00:00","closes":"00:00"}],"sameAs":["https://www.facebook.com/lawsonpharm/","https://www.instagram.com/lawsonpharm/","https://www.threads.com/@lawsonpharm","https://page.line.me/tsx6095n"],"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2027-01-01","validThrough":"2027-01-01"},{"@type":"OpeningHoursSpecification","opens":"00:00","closes":"00:00","validFrom":"2027-01-10","validThrough":"2027-01-15"}]},{"@type":"WebSite","@id":"https://pharmacy.lawson-shop.com/#website","name":"樂森藥局","alternateName":["LAWSON PHARMACY","pharmacy.lawson-shop.com"],"url":"https://pharmacy.lawson-shop.com/","inLanguage":"zh-Hant-TW","publisher":{"@id":"https://pharmacy.lawson-shop.com/#pharmacy"}}]}</script>
 </head>
 <body data-h="a">
 <div class="top"><ul class="in" aria-label="樂森的其他網站和社群">
@@ -62,7 +65,7 @@
   </div>
   <section class="in"><dl class="facts">
     <div><dt>地址</dt><dd>台南市北區<span class="nb">和緯路二段336號</span></dd></div>
-    <div><dt>時間</dt><dd>週一至週六 <span class="nb">9:00–22:00</span>，<span class="nb">週日公休</span><br><a href="/hours">1 月公休公告</a></dd></div>
+    <div><dt>時間</dt><dd>週一至週六 <span class="nb">9:00–22:00</span>，<span class="nb">週日公休</span><br><a href="/hours" data-until="2027-01-16">1 月公休公告</a></dd></div>
     <div><dt>電話</dt><dd><a href="tel:+88662511338">06-2511338</a></dd></div>
   </dl></section>
 </main>
@@ -79,5 +82,6 @@
   </ul>
 </div></footer>
 
+<script>document.querySelectorAll("[data-until]").forEach(a=>{if(new Date()>=new Date(a.dataset.until+"T00:00:00+08:00")){a.previousElementSibling.remove();a.remove()}})</script>
 </body>
 </html>
